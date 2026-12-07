@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-06 08:01:45 UTC",
-    "data_date": "2026-12-06",
+    "generated_at": "2026-12-07 08:50:30 UTC",
+    "data_date": "2026-12-07",
     "warnings": [],
     "sources": {
       "price": "Binance (data.binance.vision)",
@@ -15,48 +15,52 @@
     "BTC": {
       "symbol": "BTCUSDT",
       "name": "Bitcoin",
-      "price": 44005.31,
-      "change_24h": 0.021509464884162055,
-      "change_7d": -0.266737284675892,
-      "change_30d": -0.4197918095037182,
+      "price": 48351.04,
+      "change_24h": 0.04140323428979564,
+      "change_7d": -0.18891458808483286,
+      "change_30d": -0.36269176337353004,
       "technical": {
-        "rsi14_d": 14.73642832697638,
-        "rsi14_w": 25.218013919833467,
-        "ma20": 57778.4665,
-        "ma50": 69177.1214,
-        "ma100": 75267.45149999995,
-        "ma200": 70751.25644999997,
-        "ma200w": 68462.4433,
-        "macd": -6121.483109281624,
-        "macd_signal": -4851.762318518839,
-        "macd_hist": -1269.7207907627853,
-        "boll_mid": 57778.4665,
-        "boll_up": 70020.5585139399,
-        "boll_low": 45536.37448606011,
-        "boll_pctb": -0.06253279604158782,
+        "rsi14_d": 28.061020456626125,
+        "rsi14_w": 28.85343251428172,
+        "ma20": 57069.822499999995,
+        "ma50": 68550.29080000002,
+        "ma100": 74992.89619999996,
+        "ma200": 70617.05119999997,
+        "ma200w": 68607.36525,
+        "macd": -5923.59732325693,
+        "macd_signal": -5035.197791261329,
+        "macd_hist": -888.3995319956011,
+        "boll_mid": 57069.822499999995,
+        "boll_up": 69035.61114464665,
+        "boll_low": 45104.03385535334,
+        "boll_pctb": 0.13567873547972675,
         "mayer": {
-          "mayer": 0.6219721346022826,
-          "ma200": 70751.25644999997,
+          "mayer": 0.6846935574109617,
+          "ma200": 70617.05119999997,
           "zone": "深度低估 · 历史抄底区"
         }
       },
       "derivatives": {
         "funding": {
-          "rate": 1.30882637901e-05,
+          "rate": -9.94828159597e-05,
           "next_rate": null,
           "source": "OKX"
         },
         "open_interest": {
-          "oi_contracts": 3267710.8200000087,
-          "oi_ccy": 32677.108200000086,
+          "oi_contracts": 3442026.0100000114,
+          "oi_ccy": 34420.260100000116,
           "source": "OKX"
         },
         "long_short": {
-          "ratio": 2.34,
+          "ratio": 2.11,
           "history": [
             {
+              "ts": 1796572800000,
+              "ratio": 2.11
+            },
+            {
               "ts": 1796486400000,
-              "ratio": 2.34
+              "ratio": 2.42
             },
             {
               "ts": 1796400000000,
@@ -169,10 +173,6 @@
             {
               "ts": 1794067200000,
               "ratio": 2.96
-            },
-            {
-              "ts": 1793980800000,
-              "ratio": 2.93
             }
           ],
           "source": "OKX"
@@ -182,7 +182,7 @@
         {
           "label": "RSI(日)",
           "state": "bull",
-          "value": "15",
+          "value": "28",
           "note": "超卖，短期反弹机会"
         },
         {
@@ -194,25 +194,25 @@
         {
           "label": "价 vs MA200",
           "state": "bear",
-          "value": "-37.8%",
+          "value": "-31.5%",
           "note": "跌破年线"
         },
         {
           "label": "MACD柱",
           "state": "bear",
-          "value": "-1270",
+          "value": "-888",
           "note": "动能向下"
         },
         {
           "label": "资金费率",
-          "state": "neutral",
-          "value": "0.001%",
-          "note": "正常区间"
+          "state": "bull",
+          "value": "-0.010%",
+          "note": "空头付费，情绪偏空（常见局部底）"
         },
         {
           "label": "多空账户比",
           "state": "caution",
-          "value": "2.34",
+          "value": "2.11",
           "note": "散户过度做多，留意反向"
         },
         {
@@ -226,48 +226,52 @@
     "ETH": {
       "symbol": "ETHUSDT",
       "name": "Ethereum",
-      "price": 1402.13,
-      "change_24h": 0.054407495976778186,
-      "change_7d": -0.15341049746107072,
-      "change_30d": -0.37367722799698033,
+      "price": 1499.71,
+      "change_24h": 0.04731277409983514,
+      "change_7d": -0.0995382740214591,
+      "change_30d": -0.3305583330357461,
       "technical": {
-        "rsi14_d": 24.463371904998695,
-        "rsi14_w": 28.828789024653034,
-        "ma20": 1643.438,
-        "ma50": 1991.1280000000002,
-        "ma100": 2271.8171999999995,
-        "ma200": 2079.4843,
-        "ma200w": 2558.8215500000006,
-        "macd": -152.75910041536008,
-        "macd_signal": -141.0867057379258,
-        "macd_hist": -11.672394677434283,
-        "boll_mid": 1643.438,
-        "boll_up": 1886.0471267533026,
-        "boll_low": 1400.8288732466976,
-        "boll_pctb": 0.002681528866441868,
+        "rsi14_d": 34.33162118425673,
+        "rsi14_w": 32.015381056722276,
+        "ma20": 1628.671,
+        "ma50": 1973.5126000000005,
+        "ma100": 2262.535899999999,
+        "ma200": 2076.4632,
+        "ma200w": 2558.8964000000005,
+        "macd": -144.72093192167677,
+        "macd_signal": -141.43281479233985,
+        "macd_hist": -3.2881171293369107,
+        "boll_mid": 1628.671,
+        "boll_up": 1858.5251225995305,
+        "boll_low": 1398.8168774004696,
+        "boll_pctb": 0.21947207528514553,
         "mayer": {
-          "mayer": 0.6742681346524232,
-          "ma200": 2079.4843,
+          "mayer": 0.7222425131348342,
+          "ma200": 2076.4632,
           "zone": "深度低估 · 历史抄底区"
         }
       },
       "derivatives": {
         "funding": {
-          "rate": -7.5146883006e-05,
+          "rate": -1.52593990052e-05,
           "next_rate": null,
           "source": "OKX"
         },
         "open_interest": {
-          "oi_contracts": 6841815.74000001,
-          "oi_ccy": 684181.574000001,
+          "oi_contracts": 6941568.310000005,
+          "oi_ccy": 694156.8310000006,
           "source": "OKX"
         },
         "long_short": {
-          "ratio": 2.53,
+          "ratio": 2.28,
           "history": [
             {
+              "ts": 1796572800000,
+              "ratio": 2.28
+            },
+            {
               "ts": 1796486400000,
-              "ratio": 2.53
+              "ratio": 2.65
             },
             {
               "ts": 1796400000000,
@@ -380,10 +384,6 @@
             {
               "ts": 1794067200000,
               "ratio": 3.29
-            },
-            {
-              "ts": 1793980800000,
-              "ratio": 3.15
             }
           ],
           "source": "OKX"
@@ -392,9 +392,9 @@
       "signals": [
         {
           "label": "RSI(日)",
-          "state": "bull",
-          "value": "24",
-          "note": "超卖，短期反弹机会"
+          "state": "neutral",
+          "value": "34",
+          "note": "中性"
         },
         {
           "label": "均线结构",
@@ -405,25 +405,25 @@
         {
           "label": "价 vs MA200",
           "state": "bear",
-          "value": "-32.6%",
+          "value": "-27.8%",
           "note": "跌破年线"
         },
         {
           "label": "MACD柱",
           "state": "bear",
-          "value": "-12",
+          "value": "-3",
           "note": "动能向下"
         },
         {
           "label": "资金费率",
           "state": "bull",
-          "value": "-0.008%",
+          "value": "-0.002%",
           "note": "空头付费，情绪偏空（常见局部底）"
         },
         {
           "label": "多空账户比",
           "state": "caution",
-          "value": "2.53",
+          "value": "2.28",
           "note": "散户过度做多，留意反向"
         },
         {
@@ -436,18 +436,13 @@
     }
   },
   "eth_btc": {
-    "ratio": 0.031862745655013,
-    "change_30d": 0.07947937009867734
+    "ratio": 0.031017119797216358,
+    "change_30d": 0.05042054768957516
   },
   "sentiment": {
-    "value": 8,
+    "value": 6,
     "label": "Extreme Fear",
     "history": [
-      {
-        "ts": 1788825600,
-        "value": 69,
-        "label": "Greed"
-      },
       {
         "ts": 1788912000,
         "value": 66,
@@ -892,26 +887,31 @@
         "ts": 1796515200,
         "value": 8,
         "label": "Extreme Fear"
+      },
+      {
+        "ts": 1796601600,
+        "value": 6,
+        "label": "Extreme Fear"
       }
     ],
     "source": "alternative.me"
   },
   "onchain": {
-    "mvrv": 1.1281,
-    "mvrvZscore": 0.2194,
-    "realizedPrice": 52944.56,
+    "mvrv": 1.1282,
+    "mvrvZscore": 0.2192,
+    "realizedPrice": 52870.7,
     "nupl": 0.1136,
-    "sthMvrv": 0.8315,
-    "sthRealizedPrice": 71833.1,
-    "puellMultiple": 0.7146,
-    "sopr": 0.9941,
-    "date": "2026-11-29",
+    "sthMvrv": 0.834,
+    "sthRealizedPrice": 71539.07,
+    "puellMultiple": 0.704,
+    "sopr": 0.9773,
+    "date": "2026-11-30",
     "stale_fields": [],
     "signals": [
       {
         "label": "价 vs 短期持有者成本",
         "state": "bear",
-        "value": "$71,833",
+        "value": "$71,539",
         "note": "价在 STH 成本之下：短期持有者整体亏损，常见恐慌/筑底区"
       },
       {
@@ -923,36 +923,36 @@
       {
         "label": "SOPR",
         "state": "bull",
-        "value": "0.994",
+        "value": "0.977",
         "note": "整体在亏损卖出（投降）"
       }
     ]
   },
   "cycle": {
     "halving_date": "2024-04-20",
-    "days_since_halving": 960,
-    "phase_pct": 0.6584362139917695,
-    "next_halving_eta_days": 498,
+    "days_since_halving": 961,
+    "phase_pct": 0.659122085048011,
+    "next_halving_eta_days": 497,
     "pi_cycle": {
-      "ma111": 75329.98702702699,
-      "ma350x2": 146966.32805714296,
-      "ratio": 0.5125663002054283,
+      "ma111": 75204.30279279276,
+      "ma350x2": 146750.06337142867,
+      "ratio": 0.5124652151082789,
       "triggered": false
     },
     "mayer": {
-      "mayer": 0.6219721346022826,
-      "ma200": 70751.25644999997,
+      "mayer": 0.6846935574109617,
+      "ma200": 70617.05119999997,
       "zone": "深度低估 · 历史抄底区"
     },
-    "mvrvZscore": 0.2194,
+    "mvrvZscore": 0.2192,
     "nupl": 0.1136,
-    "puell": 0.7146,
-    "realizedPrice": 52944.56,
+    "puell": 0.704,
+    "realizedPrice": 52870.7,
     "zone": "周期早中段（估值偏低-中性）",
     "state": "bull",
     "reasons": [
       "MVRV-Z=0.22",
-      "Mayer=0.62（深度低估 · 历史抄底区）",
+      "Mayer=0.68（深度低估 · 历史抄底区）",
       "Pi Cycle 未触发(比值0.51)",
       "NUPL=0.11"
     ],
@@ -967,9 +967,9 @@
       "window_start_date": "2026-06-06",
       "median_date": "2026-09-26",
       "window_end_date": "2026-10-31",
-      "days_to_window_start": -183,
-      "days_to_median": -71,
-      "days_to_window_end": -36,
+      "days_to_window_start": -184,
+      "days_to_median": -72,
+      "days_to_window_end": -37,
       "phase": "after"
     },
     "historical_cycles": [
@@ -1008,10 +1008,6 @@
       "sum5d": -1799.0000000000002,
       "cumulative": 49469.0,
       "recent": [
-        {
-          "date": "17 Nov 2026",
-          "flow": -239.9
-        },
         {
           "date": "18 Nov 2026",
           "flow": -306.5
@@ -1070,10 +1066,6 @@
       "sum5d": -364.7,
       "cumulative": 10595.0,
       "recent": [
-        {
-          "date": "17 Nov 2026",
-          "flow": -29.1
-        },
         {
           "date": "18 Nov 2026",
           "flow": -39.8
